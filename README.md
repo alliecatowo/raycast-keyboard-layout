@@ -1,5 +1,7 @@
 # Keyboard Layout Visualizer
 
+[![CI](https://github.com/alliecatowo/raycast-keyboard-layout/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/raycast-keyboard-layout/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 A Raycast extension for QMK/ZMK keyboard enthusiasts. Visualize your custom keymaps, search for keys across layers, and manage multiple board profiles — all from your launcher.
 
 <picture>
@@ -102,3 +104,7 @@ npm run dev    # Start Raycast dev mode
 npm run build  # Build for production
 npm run lint   # Lint with Raycast ESLint config
 ```
+
+## License
+
+[MIT](LICENSE)
